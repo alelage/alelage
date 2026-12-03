@@ -1,4 +1,4 @@
-I'm Alejandro Lage Castellanos, physicist, teacher and researcher at the <b> Center of Complex Systems </b> in Havana University, Cuba.
+I'm Alejandro Lage Castellanos, physicist, researcher at the <b> Centre Borelli </b> in Ecole Normale Superieure Paris-Saclay, France.
 
 I'm interested in applications of physics to Complex Systems. Currently working on 
 <ul>
